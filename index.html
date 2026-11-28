@@ -381,7 +381,7 @@ if(renderer){
   const scene = new THREE.Scene();
   scene.fog = new THREE.FogExp2(0x06070c, 0.16);
   const camera = new THREE.PerspectiveCamera(52, innerWidth/innerHeight, 0.01, 100);
-  camera.position.set(1.9, 1.25, 2.5);
+  camera.position.set(2.35, 1.45, 0.95);
 
   const controls = new OrbitControls(camera, canvas);
   controls.enableDamping = true;
@@ -501,7 +501,7 @@ if(renderer){
   });
 
   function resetView(){
-    camera.position.set(1.9, 1.25, 2.5);
+    camera.position.set(2.35, 1.45, 0.95);
     controls.target.set(0,0,0);
     controls.update();
   }
